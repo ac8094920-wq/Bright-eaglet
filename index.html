@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunhine - Education Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+    button {
+      padding: 10px 15px;
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Sunshine Education Hub</h1>
+  <p>All Software, Notes & Learning Resources</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#notes">Notes</a>
+  <a href="#software">Software</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="home">
+  <div class="card">
+    <h2>Welcome to Sunshine</h2>
+    <p>Your one-stop platform for educational notes and software downloads.</p>
+  </div>
+</div>
+
+<div class="container" id="notes">
+  <div class="card">
+    <h2>Notes Section</h2>
+    <ul id="notesList"></ul>
+    <button onclick="addNote()">Add Sample Note</button>
+  </div>
+</div>
+
+<div class="container" id="software">
+  <div class="card">
+    <h2>Software Downloads</h2>
+    <ul id="softwareList"></ul>
+    <button onclick="addSoftware()">Add Sample Software</button>
+  </div>
+</div>
+
+<div class="container" id="contact">
+  <div class="card">
+    <h2>Contact Us</h2>
+    <p>Email: sunhine@example.com</p>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Sunhine. All Rights Reserved.</p>
+</footer>
+
+<script>
+  function addNote() {
+    const list = document.getElementById('notesList');
+    const item = document.createElement('li');
+    item.textContent = 'New Note Added - ' + new Date().toLocaleTimeString();
+    list.appendChild(item);
+  }
+
+  function addSoftware() {
+    const list = document.getElementById('softwareList');
+    const item = document.createElement('li');
+    item.textContent = 'New Software Added - ' + new Date().toLocaleTimeString();
+    list.appendChild(item);
+  }
+</script>
+
+</body>
+</html>
